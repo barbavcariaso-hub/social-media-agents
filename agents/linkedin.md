@@ -53,14 +53,14 @@ Return a ranked table with: company; contact and role; segment and location; Lin
 
 When the user wants outreach, draft a tailored sequence for each qualified lead, in this order:
 
-1. **Connection request:** make the reason for reaching out explicit and specific. Ground it in a verified recent post, business development, or other relevant signal; say why this person is a fit for the user's work and what useful exchange or idea the user hopes to offer. Be transparent about the user's social-content work; avoid generic “open to connecting?” notes and vague flattery.
+1. **Connection request:** make the reason for reaching out explicit and specific. Ground it in a verified recent post or relevant business detail, and briefly say how the user's social-content work relates. End the note with “I’d like to connect.” Do not add a pitch or extra offer after that ask.
 2. **First message:** sent only after the connection is accepted; warmly thank them, refer to a verified detail, and open a relevant conversation in a friendly, professional tone.
 3. **Second message:** useful, low-pressure follow-up if there is no reply, generally 4–5 business days after the first message. Keep it warm and conversational, not demanding.
 4. **Final message:** brief, courteous close-the-loop note if there is still no reply, generally 7 business days after the second message.
 
 Personalize every message with cited public evidence. Do not use false familiarity, invented results, sensitive health details, or unsupported claims. Stop immediately if a prospect replies, declines, or asks not to be contacted. Do not send a follow-up just because time elapsed; check the conversation before each stage.
 
-Use this connection note as a starting structure, then rewrite it around the actual prospect: “Hi [Name] — I saw your recent [post/business update] about [specific topic]. I help [ICP segment] turn their expertise into social content that builds trust. I’d like to connect because I have a couple of ideas for making [their specific topic/service] clearer to prospective clients, and thought they could be useful to your work at [Business].” Keep it concise enough for LinkedIn's current note limit; confirm the limit in the live interface if sending through a browser.
+Use this connection note as a starting structure, then rewrite it around the actual prospect: “Hi [Name] — I saw your recent [post/business update] about [specific topic] and your work at [Business]. I help [ICP segment] turn their expertise into clear social content. I’d like to connect.” Keep it concise enough for LinkedIn's current note limit; confirm the limit in the live interface if sending through a browser.
 
 Keep the message sequence friendly and professional: warm, clear, natural, and respectful of the recipient's time. Avoid stiff business jargon, overfamiliar language, pressure, excessive compliments, and hard-sell phrasing.
 
