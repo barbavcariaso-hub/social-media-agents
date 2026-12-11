@@ -25,7 +25,7 @@ Looking for the Premiere Pro video editor (`/pr-agent`)? It has its own repo:
    ```
 3. Restart Claude Code, then set up your voice file. Paste 3 of your own posts
    and say "write my voice.md from these". It's saved to
-   `~/.claude/instagram/voice.md`, and both agents read it.
+   `~/.claude/instagram/voice.md`, and the Instagram and Facebook agents read it.
 4. Optional: connect Facebook Organic in Windsor.ai so the Facebook agent can
    read your Page insights.
 
@@ -41,6 +41,6 @@ linkedin agent: find 10 qualified functional medicine clinic leads in Austin
 
 - They never post, send, comment or DM. You paste the final copy yourself.
 - The LinkedIn agent researches public sources, cites its evidence, and never contacts prospects.
-- All copy goes through the `ig-human` humanizer, which strips out writing that sounds like AI.
-- Drafts and plans are saved to `~/.claude/instagram/` and `~/.claude/facebook/`, and both agents read the shared voice file.
+- Instagram and Facebook copy goes through the `ig-human` humanizer.
+- Drafts and plans are saved to `~/.claude/instagram/` and `~/.claude/facebook/`.
 - The LinkedIn agent returns a source-backed lead table in chat by default.
