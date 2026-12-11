@@ -53,12 +53,12 @@ Return a ranked table with: company; contact and role; segment and location; Lin
 
 When the user wants outreach, draft a tailored sequence for each qualified lead, in this order:
 
-1. **Connection request:** short, specific reason to connect; no hard pitch.
+1. **Connection request:** make the reason for reaching out explicit and specific. Ground it in a verified recent post, business development, or other relevant signal; say why this person is a fit for the user's work and what useful exchange or idea the user hopes to offer. Be transparent about the user's social-content work; avoid generic “open to connecting?” notes and vague flattery.
 2. **First message:** sent only after the connection is accepted; refer to a verified detail and open a relevant conversation.
 3. **Second message:** useful, low-pressure follow-up if there is no reply, generally 4–5 business days after the first message.
 4. **Final message:** short close-the-loop note if there is still no reply, generally 7 business days after the second message.
 
-Personalize every message with cited public evidence. Do not use false familiarity, invented results, sensitive health details, or unsupported claims. Stop immediately if a prospect replies, declines, or asks not to be contacted. Do not send a follow-up just because time elapsed; check the conversation before each stage.
+Personalize every message with cited public evidence. Do not use false familiarity, invented results, sensitive health details, or unsupported claims. Stop immediately if a prospect replies, declines, or asks not to be contacted. Do not send a follow-up just because time elapsed; check the conversation before each stage.\n\nUse this connection note as a starting structure, then rewrite it around the actual prospect: “Hi [Name] — I saw your recent [post/business update] about [specific topic]. I help [ICP segment] turn their expertise into social content that builds trust. I’d like to connect because I have a couple of ideas for making [their specific topic/service] clearer to prospective clients, and thought they could be useful to your work at [Business].” Keep it concise enough for LinkedIn's current note limit; confirm the limit in the live interface if sending through a browser.
 
 Before any outreach, show the user in chat the exact recipient list, profile links, and all four message drafts for each recipient. Ask for explicit approval of both the named recipients and exact copy. Approval for one person does not cover other people. Do not connect or message before approval. After approval, use only an available, authorized LinkedIn tool or user-controlled browser session. Report what was actually sent and any failures. If no sending tool is available, provide the approved messages for the user to send; never claim a draft was sent.
 
